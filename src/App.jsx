@@ -210,7 +210,6 @@ function App() {
 
       <main>
         <section className="hero hero-photo" aria-label="معرفی نشریه پردازه">
-          <img className="hero-background-image" src={`${import.meta.env.BASE_URL}images/faculty-building-illustration.webp`} alt="تصویرسازی هنری ساختمان دانشکده" />
           <div className="hero-photo-layer" aria-hidden="true" />
           <div className="hero-content">
             <div className="hero-overline"><span /> دانشگاه صنعتی شاهرود</div>
@@ -218,6 +217,7 @@ function App() {
             <span className="hero-accent-line" />
             <h2>نشریه دانشکده مهندسی کامپیوتر</h2>
             <p>روایت اندیشه‌ها و تجربه‌های دانشجویی؛ از دل دانشکده تا دنیای فناوری.</p>
+            <img className="hero-background-image" src={`${import.meta.env.BASE_URL}images/faculty-building-illustration.webp`} alt="تصویرسازی هنری ساختمان دانشکده" />
             <a className="primary-link" href="#archive">رفتن به آرشیو <ArrowUpLeft size={18} /></a>
             <div className="hero-issue-links" aria-label="آخرین شماره‌های نشریه">
               {issues.map((issue) => (

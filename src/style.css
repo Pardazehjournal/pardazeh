@@ -538,10 +538,10 @@ button { font: inherit; color: inherit; }
 .hero-issue-no {
   position: absolute;
   left: 7px;
-  top: -20px;
+  top: -1px;
   z-index: -1;
   color: rgba(145,184,255,.10);
-  font: 900 112px/.95 Arial, sans-serif;
+  font: 900 95px/.95 Arial, sans-serif;
   letter-spacing: -9px;
   direction: ltr;
   pointer-events: none;
@@ -567,7 +567,21 @@ button { font: inherit; color: inherit; }
 .hero-issue-info strong { color: #f7f9ff; font-size: 13px; font-weight: 700; }
 .hero-issue-date { color: #b9c9e5; font-size: 9px; }
 .hero-issue-open { display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; color: #d8e6ff; font-size: 8px; }
-.hero-issue-arrow { display: grid; place-items: center; align-self: flex-end; width: 30px; height: 30px; flex: 0 0 30px; border: 1px solid rgba(134,177,255,.55); border-radius: 50%; color: #cfe0ff; transition: color .25s, background .25s, transform .25s; }
+.hero-issue-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-end;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 30px;
+  padding: 0;
+  line-height: 0;
+  border: 1px solid rgba(134,177,255,.55);
+  border-radius: 50%;
+  color: #cfe0ff;
+  transition: color .25s, background .25s, transform .25s;
+}
 .hero-issue:hover .hero-issue-arrow { background: #5b91f2; color: white; transform: translateX(-3px); }
 .hero-photo-meta { right: 6vw; bottom: 34px; z-index: 2; }
 .hero-photo .hero-foot { z-index: 2; }
@@ -2424,4 +2438,51 @@ button { font: inherit; color: inherit; }
   box-shadow:
     0 15px 35px rgba(27, 119, 207, 0.22),
     inset 0 1px 1px rgba(255, 255, 255, 0.3) !important;
+}
+@media (max-width: 700px) {
+  .hero-background-image {
+    order: 0 !important;
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 18px 0 !important;
+    transform: none !important;
+  }
+}
+@media (max-width: 700px) {
+@media (max-width: 700px) {
+  .hero-issue-links {
+    width: 100%;
+    gap: 10px !important;
+  }
+
+  .hero-issue {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 12px !important;
+    gap: 10px !important;
+    transform: none !important;
+    border-radius: 16px !important;
+  }
+
+  .hero-issue:hover,
+  .hero-issue:active {
+    transform: none !important;
+  }
+
+  .hero-issue-info {
+    min-width: 0 !important;
+  }
+
+  .hero-issue-arrow {
+    width: 26px !important;
+    height: 26px !important;
+    flex: 0 0 26px !important;
+  }
+}
 }
