@@ -2486,3 +2486,45 @@ button { font: inherit; color: inherit; }
   }
 }
 }
+
+.desktop-hero-image {
+  display: block;
+}
+
+.mobile-hero-image {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .desktop-hero-image {
+    display: none !important;
+  }
+
+  .mobile-hero-image {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 18px 0 !important;
+    transform: none !important;
+  }
+}
+.mobile-hero-image {
+  display: none !important;
+}
+
+@media (max-width: 700px) {
+  .hero-background-image {
+    display: none !important;
+  }
+
+  .mobile-hero-image {
+    display: block !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 18px 0 !important;
+  }
+}
