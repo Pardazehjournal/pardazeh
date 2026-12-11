@@ -5,18 +5,18 @@ import {
 
 const issues = [
   {
-    number: "11",
-    date: "شهریور ۱۴۰۵",
-    title: "شماره یازدهم",
-    cover: "covers/issue-11.jpg",
-    href: "https://pardazehjournal.github.io/Pardazeh-11/",
-  },
-  {
     number: "10",
     date: "اسفند ۱۴۰۴",
     title: "شماره دهم",
     cover: "covers/issue-10.jpg",
     href: "https://pardazehjournal.github.io/Pardazeh-10/",
+  },  
+  {
+    number: "11",
+    date: "شهریور ۱۴۰۵",
+    title: "شماره یازدهم",
+    cover: "covers/issue-11.jpg",
+    href: "https://pardazehjournal.github.io/Pardazeh-11/",
   },
 ];
 
